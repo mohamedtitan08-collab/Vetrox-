@@ -1,0 +1,6 @@
+pyTelegramBotAPI
+requests
+Pillow
+flask
+gunicorn
+python-telegram-bot
